@@ -1,0 +1,28 @@
+# Compiled binaries
+*.o
+*.out
+*.elf
+balance_robot
+balance_kalman
+orientation
+
+# Build directory
+build/
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Debug
+core
+*.core
+
+# Dependencies
+deps/
